@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Muhammad Umar – AI-Powered Video Editor specializing in Cinematic History, Brand Ads, and Animation.">
+  <title>Muhammad Umar | AI Video Editor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-dot"></span>
+        MUHAMMAD UMAR
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#booking" class="btn btn-primary">Book a Session</a>
+
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile nav overlay -->
+  <div class="nav-mobile-overlay" id="nav-mobile-overlay" role="dialog" aria-modal="true">
+    <a href="#services"  class="mobile-nav-link">Services</a>
+    <a href="#projects"  class="mobile-nav-link">Projects</a>
+    <a href="#process"   class="mobile-nav-link">Process</a>
+    <a href="#contact"   class="mobile-nav-link">Contact</a>
+    <a href="#booking"   class="btn btn-teal" style="margin-top:1rem;">Book a Session</a>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-glow hero-glow--yellow" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow--green"  aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 class="hero-headline">
+          <span class="headline-main">Mastering Motion,</span>
+          <span class="headline-accent">Unbound by Time</span>
+        </h1>
+        <p class="hero-subtitle">
+          High-quality AI-powered editing tailored for Cinematic History,
+          Strategic Finance, and High-Conversion Brand Ads.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#services" class="btn btn-teal">Explore Services</a>
+          <a href="#projects" class="btn btn-ghost">View Work</a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <img
+          src="img.png"
+          alt="Muhammad Umar — AI Video Editor"
+          class="hero-photo"
+          width="500"
+          height="500"
+          draggable="false"
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SERVICES SECTION
+  ═══════════════════════════════════════════ -->
+  <section id="services" class="section-container">
+    <div class="section-header reveal">
+      <span class="section-tag">What I Do</span>
+      <h2 class="section-title">Services</h2>
+      <p class="section-subtitle">Precision-crafted visuals powered by AI and human artistry.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- Card 1: Animation Video -->
+      <article class="service-card reveal" style="--reveal-delay: 0ms">
+        <div class="service-card__image-wrap">
+          <img src="image1.png" alt="Animation Video — warriors in action" loading="lazy">
+          <div class="service-card__overlay" aria-hidden="true"></div>
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__tag">Animation</span>
+          <h3 class="service-card__title">Animation Video</h3>
+          <p class="service-card__desc">
+            Simple and minimal animations. Perfect for financial-based projects,
+            action, war sequences, or any imaginative concept.
+          </p>
+          <a href="#contact" class="btn-ghost-sm">Get a Quote →</a>
+        </div>
+      </article>
+
+      <!-- Card 2: History AI Video -->
+      <article class="service-card reveal" style="--reveal-delay: 120ms">
+        <div class="service-card__image-wrap">
+          <img src="image2.png" alt="History AI Video — WWII aerial battle" loading="lazy">
+          <div class="service-card__overlay" aria-hidden="true"></div>
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__tag">History · AI</span>
+          <h3 class="service-card__title">History AI Video</h3>
+          <p class="service-card__desc">
+            Cinematic AI visuals exploring anything from the historical past to a fictional
+            future. Highlighting the art of AI cinematography.
+          </p>
+          <a href="#contact" class="btn-ghost-sm">Get a Quote →</a>
+        </div>
+      </article>
+
+      <!-- Card 3: AI Product Shooting -->
+      <article class="service-card reveal" style="--reveal-delay: 240ms">
+        <div class="service-card__image-wrap">
+          <img src="image3.png" alt="AI Product Shooting — perfume, watch, shirt" loading="lazy">
+          <div class="service-card__overlay" aria-hidden="true"></div>
+        </div>
+        <div class="service-card__body">
+          <span class="service-card__tag">Product · AI</span>
+          <h3 class="service-card__title">AI Product Shooting</h3>
+          <p class="service-card__desc">
+            Highly detailed product showcases featuring manual + AI workflows. Perfect for
+            perfumes, creams, watches, shirts, garments, and more.
+          </p>
+          <a href="#contact" class="btn-ghost-sm">Get a Quote →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       PROJECTS SECTION
+  ═══════════════════════════════════════════ -->
+  <section id="projects" class="section-container">
+    <div class="section-header reveal">
+      <span class="section-tag">Portfolio</span>
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">Selected work — more projects dropping soon.</p>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card project-card--placeholder reveal" style="--reveal-delay: 0ms">
+        <span class="project-card__plus">+</span>
+        <p class="project-card__label">Coming Soon</p>
+      </div>
+      <div class="project-card project-card--placeholder reveal" style="--reveal-delay: 80ms">
+        <span class="project-card__plus">+</span>
+        <p class="project-card__label">Coming Soon</p>
+      </div>
+      <div class="project-card project-card--placeholder reveal" style="--reveal-delay: 160ms">
+        <span class="project-card__plus">+</span>
+        <p class="project-card__label">Coming Soon</p>
+      </div>
+      <div class="project-card project-card--placeholder reveal" style="--reveal-delay: 240ms">
+        <span class="project-card__plus">+</span>
+        <p class="project-card__label">Coming Soon</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       PROCESS SECTION
+  ═══════════════════════════════════════════ -->
+  <section id="process" class="section-container">
+    <div class="section-header reveal">
+      <span class="section-tag">How It Works</span>
+      <h2 class="section-title">The Process</h2>
+      <p class="section-subtitle">Every project follows a battle-tested creative pipeline.</p>
+      <p class="process-team-badge">
+        <span class="badge-icon">👥</span>
+        10+ dedicated team members collaborate on every project
+      </p>
+    </div>
+
+    <div class="process-track" id="process-track">
+
+      <!-- Step 1: Script Writing (left) -->
+      <div class="process-step">
+        <div class="step-side step-side--left reveal" style="--reveal-delay: 0ms">
+          <span class="step-icon">📝</span>
+          <h3 class="step-title">Script Writing</h3>
+          <p class="step-desc">Crafting the narrative foundation — story beats, visual hooks, and pacing strategy that guides every decision ahead.</p>
+        </div>
+        <div class="step-center">
+          <div class="step-node"><span class="step-number">01</span></div>
+        </div>
+        <div class="step-side step-side--empty"></div>
+      </div>
+
+      <!-- Step 2: Sound Design (right) -->
+      <div class="process-step">
+        <div class="step-side step-side--empty"></div>
+        <div class="step-center">
+          <div class="step-node"><span class="step-number">02</span></div>
+        </div>
+        <div class="step-side step-side--right reveal" style="--reveal-delay: 100ms">
+          <span class="step-icon">🎵</span>
+          <h3 class="step-title">Sound Design</h3>
+          <p class="step-desc">Selecting and layering the sonic landscape — music, ambient sound, and SFX that emotionally anchor the visuals.</p>
+        </div>
+      </div>
+
+      <!-- Step 3: Visual Refinement (left) -->
+      <div class="process-step">
+        <div class="step-side step-side--left reveal" style="--reveal-delay: 0ms">
+          <span class="step-icon">🎨</span>
+          <h3 class="step-title">Visual Refinement</h3>
+          <p class="step-desc">AI generation, color grading, and motion polish — transforming raw assets into cinematic-quality frames.</p>
+        </div>
+        <div class="step-center">
+          <div class="step-node"><span class="step-number">03</span></div>
+        </div>
+        <div class="step-side step-side--empty"></div>
+      </div>
+
+      <!-- Step 4: Voice-Over Matching (right) -->
+      <div class="process-step">
+        <div class="step-side step-side--empty"></div>
+        <div class="step-center">
+          <div class="step-node"><span class="step-number">04</span></div>
+        </div>
+        <div class="step-side step-side--right reveal" style="--reveal-delay: 100ms">
+          <span class="step-icon">🎙️</span>
+          <h3 class="step-title">Voice-Over Matching</h3>
+          <p class="step-desc">Syncing visuals frame-perfectly to the voice-over — every cut lands on the right word, every breath shapes the cut.</p>
+        </div>
+      </div>
+
+      <!-- Step 5: Visual Editing (left) -->
+      <div class="process-step">
+        <div class="step-side step-side--left reveal" style="--reveal-delay: 0ms">
+          <span class="step-icon">✂️</span>
+          <h3 class="step-title">Visual Editing</h3>
+          <p class="step-desc">Timeline assembly — transitions, motion graphics, text overlays, and pacing fine-tuned to maximum engagement.</p>
+        </div>
+        <div class="step-center">
+          <div class="step-node"><span class="step-number">05</span></div>
+        </div>
+        <div class="step-side step-side--empty"></div>
+      </div>
+
+      <!-- Step 6: Finishing Touch (right) -->
+      <div class="process-step">
+        <div class="step-side step-side--empty"></div>
+        <div class="step-center">
+          <div class="step-node"><span class="step-number">06</span></div>
+        </div>
+        <div class="step-side step-side--right reveal" style="--reveal-delay: 100ms">
+          <span class="step-icon">✨</span>
+          <h3 class="step-title">Finishing Touch</h3>
+          <p class="step-desc">Final export, quality check, and delivery in every format you need — broadcast-ready, social-optimized, or both.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       BOOK A SESSION SECTION
+  ═══════════════════════════════════════════ -->
+  <section id="booking" class="section-container">
+    <div class="section-header reveal">
+      <span class="section-tag">Schedule</span>
+      <h2 class="section-title">Book a Session</h2>
+      <p class="section-subtitle">Pick a date and time — let's talk about your project.</p>
+    </div>
+
+    <div class="booking-layout">
+
+      <!-- Calendar -->
+      <div class="calendar-card glass-card reveal" style="--reveal-delay: 0ms">
+        <div class="cal-header">
+          <button class="cal-nav" id="cal-prev" aria-label="Previous month">&#8249;</button>
+          <span class="cal-month-label" id="cal-month-label">Loading…</span>
+          <button class="cal-nav" id="cal-next" aria-label="Next month">&#8250;</button>
+        </div>
+        <div class="cal-weekdays" aria-hidden="true">
+          <span>Su</span>
+          <span>Mo</span>
+          <span>Tu</span>
+          <span>We</span>
+          <span>Th</span>
+          <span>Fr</span>
+          <span>Sa</span>
+        </div>
+        <div class="cal-grid" id="cal-grid" role="grid" aria-label="Calendar"></div>
+      </div>
+
+      <!-- Time slots -->
+      <div class="timeslot-panel glass-card reveal" style="--reveal-delay: 150ms">
+        <h3 class="timeslot-title">Available Times</h3>
+        <p class="timeslot-date-label" id="timeslot-date">← Select a date to see available slots</p>
+        <div class="timeslot-grid" id="timeslot-grid">
+          <p class="timeslot-empty">No date selected</p>
+        </div>
+        <p class="booking-notice">
+          Full Google Calendar integration coming soon — bookings will sync automatically.
+        </p>
+        <button class="btn btn-teal btn-full" id="confirm-booking" disabled>
+          Confirm Session
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CONTACT SECTION
+  ═══════════════════════════════════════════ -->
+  <section id="contact" class="section-container">
+    <div class="section-header reveal">
+      <span class="section-tag">Get in Touch</span>
+      <h2 class="section-title">Let's Work Together</h2>
+      <p class="section-subtitle">Have a project in mind? Let's bring it to life.</p>
+    </div>
+
+    <div class="contact-layout">
+
+      <!-- Info card -->
+      <div class="contact-info glass-card reveal" style="--reveal-delay: 0ms">
+        <h3>Start a Conversation</h3>
+        <p>Whether you have a project idea, a deadline to meet, or just want to talk about AI video — reach out. We respond within 24 hours.</p>
+        <ul class="contact-links">
+          <li class="contact-link-item">
+            <span class="contact-icon">✉</span>
+            <a href="mailto:hello@muhammadumar.com">hello@muhammadumar.com</a>
+          </li>
+          <li class="contact-link-item">
+            <span class="contact-icon">📍</span>
+            <span style="font-size:0.875rem; color: var(--color-text-muted);">Available Worldwide · Remote</span>
+          </li>
+          <li class="contact-link-item">
+            <span class="contact-icon">⚡</span>
+            <span style="font-size:0.875rem; color: var(--color-text-muted);">Response time: &lt; 24 hours</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Contact form -->
+      <form id="contact-form" class="contact-form glass-card reveal" style="--reveal-delay: 150ms" novalidate>
+        <div class="form-group">
+          <label for="f-name">Name</label>
+          <input id="f-name" type="text" name="name" placeholder="Your full name" autocomplete="name">
+          <span class="form-error" id="err-name"></span>
+        </div>
+        <div class="form-group">
+          <label for="f-email">Email</label>
+          <input id="f-email" type="email" name="email" placeholder="your@email.com" autocomplete="email">
+          <span class="form-error" id="err-email"></span>
+        </div>
+        <div class="form-group">
+          <label for="f-message">Message</label>
+          <textarea id="f-message" name="message" rows="5" placeholder="Tell me about your project — type of video, deadline, platform…"></textarea>
+          <span class="form-error" id="err-message"></span>
+        </div>
+        <button type="submit" class="btn btn-teal btn-full" id="submit-btn">
+          Send Message
+        </button>
+        <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-dot"></span>
+        MUHAMMAD UMAR
+      </a>
+      <p class="footer-copy">&copy; 2025 Muhammad Umar. All rights reserved.</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
